@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "451739151290",
+    "project_id": "skycart-a4025",
+    "storage_bucket": "skycart-a4025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451739151290:android:7a84f0902051acc08d0b83",
+        "android_client_info": {
+          "package_name": "com.example.skycart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "451739151290-r5kjg7miia22ikjrrd6u9rko5cujqpum.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.skycart",
+            "certificate_hash": "4bcaac0622794a8a0d358aad3da85cc30986b114"
+          }
+        },
+        {
+          "client_id": "451739151290-ll7bm2i73k8ljhc219qukbnrpld05trk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACH1Sq-Jo9E6EF8shFvEReHxbfrd4kr6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "451739151290-ll7bm2i73k8ljhc219qukbnrpld05trk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
